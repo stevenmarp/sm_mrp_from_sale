@@ -1,0 +1,87 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e-20250424\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 02:30+0000\n"
+"PO-Revision-Date: 2026-12-04 02:30+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_mrp_from_sale
+#. odoo-python
+#: code:addons/sm_mrp_from_sale/models/workflow.py:0
+msgid "Add at least one goods line with a positive quantity."
+msgstr "Aggiungere almeno una riga merci con una quantità positiva."
+
+#. module: sm_mrp_from_sale
+#. odoo-python
+#: code:addons/sm_mrp_from_sale/models/workflow.py:0
+msgid "Cancelled sales orders cannot create manufacturing orders."
+msgstr "Gli ordini cliente annullati non possono creare ordini di produzione."
+
+#. module: sm_mrp_from_sale
+#: model_terms:ir.ui.view,arch_db:sm_mrp_from_sale.view_sale_create_mo
+msgid "Create MO"
+msgstr "Crea MO"
+
+#. module: sm_mrp_from_sale
+#: model_terms:ir.ui.view,arch_db:sm_mrp_from_sale.view_sale_create_mo
+msgid "Created MOs"
+msgstr "MO creati"
+
+#. module: sm_mrp_from_sale
+#: model:ir.model.fields,field_description:sm_mrp_from_sale.field_sale_order__sm_direct_production_count
+msgid "Direct MO Count"
+msgstr "Conteggio MO diretto"
+
+#. module: sm_mrp_from_sale
+#: model:ir.model.fields,field_description:sm_mrp_from_sale.field_sale_order__sm_direct_production_ids
+msgid "Direct Manufacturing Orders"
+msgstr "Ordini di produzione diretti"
+
+#. module: sm_mrp_from_sale
+#: model:ir.model,name:sm_mrp_from_sale.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "Ordine di produzione"
+
+#. module: sm_mrp_from_sale
+#. odoo-python
+#: code:addons/sm_mrp_from_sale/models/workflow.py:0
+msgid "Manufacturing Orders"
+msgstr "Ordini di produzione"
+
+#. module: sm_mrp_from_sale
+#: model:ir.model,name:sm_mrp_from_sale.model_sale_order
+msgid "Sales Order"
+msgstr "Ordine di vendita"
+
+#. module: sm_mrp_from_sale
+#. odoo-python
+#: code:addons/sm_mrp_from_sale/models/workflow.py:0
+msgid "Select a sales order from your active companies."
+msgstr "Seleziona un ordine di vendita dalle tue aziende attive."
+
+#. module: sm_mrp_from_sale
+#: model:ir.model.fields,field_description:sm_mrp_from_sale.field_mrp_production__sm_source_sale_line_id
+msgid "Source Sales Line"
+msgstr "Linea di vendita di origine"
+
+#. module: sm_mrp_from_sale
+#: model:ir.model.fields,field_description:sm_mrp_from_sale.field_mrp_production__sm_source_sale_id
+msgid "Source Sales Order"
+msgstr "Ordine di vendita di origine"
+
+#. module: sm_mrp_from_sale
+#. odoo-python
+#: code:addons/sm_mrp_from_sale/models/workflow.py:0
+msgid ""
+"You need Sales and Manufacturing access to create manufacturing orders."
+msgstr ""
+"Per creare ordini di produzione è necessario l'accesso alle vendite e alla "
+"produzione."

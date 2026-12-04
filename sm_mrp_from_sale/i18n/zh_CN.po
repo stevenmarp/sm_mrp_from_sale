@@ -1,0 +1,85 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e-20250424\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 02:30+0000\n"
+"PO-Revision-Date: 2026-12-04 02:30+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_mrp_from_sale
+#. odoo-python
+#: code:addons/sm_mrp_from_sale/models/workflow.py:0
+msgid "Add at least one goods line with a positive quantity."
+msgstr "添加至少一个数量为正的货物行。"
+
+#. module: sm_mrp_from_sale
+#. odoo-python
+#: code:addons/sm_mrp_from_sale/models/workflow.py:0
+msgid "Cancelled sales orders cannot create manufacturing orders."
+msgstr "已取消的销售订单无法创建制造订单。"
+
+#. module: sm_mrp_from_sale
+#: model_terms:ir.ui.view,arch_db:sm_mrp_from_sale.view_sale_create_mo
+msgid "Create MO"
+msgstr "创建MO"
+
+#. module: sm_mrp_from_sale
+#: model_terms:ir.ui.view,arch_db:sm_mrp_from_sale.view_sale_create_mo
+msgid "Created MOs"
+msgstr "创建 MO"
+
+#. module: sm_mrp_from_sale
+#: model:ir.model.fields,field_description:sm_mrp_from_sale.field_sale_order__sm_direct_production_count
+msgid "Direct MO Count"
+msgstr "直接MO计数"
+
+#. module: sm_mrp_from_sale
+#: model:ir.model.fields,field_description:sm_mrp_from_sale.field_sale_order__sm_direct_production_ids
+msgid "Direct Manufacturing Orders"
+msgstr "直接制造订单"
+
+#. module: sm_mrp_from_sale
+#: model:ir.model,name:sm_mrp_from_sale.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "制造订单"
+
+#. module: sm_mrp_from_sale
+#. odoo-python
+#: code:addons/sm_mrp_from_sale/models/workflow.py:0
+msgid "Manufacturing Orders"
+msgstr "制造订单"
+
+#. module: sm_mrp_from_sale
+#: model:ir.model,name:sm_mrp_from_sale.model_sale_order
+msgid "Sales Order"
+msgstr "销售订单"
+
+#. module: sm_mrp_from_sale
+#. odoo-python
+#: code:addons/sm_mrp_from_sale/models/workflow.py:0
+msgid "Select a sales order from your active companies."
+msgstr "从您的活跃公司中选择销售订单。"
+
+#. module: sm_mrp_from_sale
+#: model:ir.model.fields,field_description:sm_mrp_from_sale.field_mrp_production__sm_source_sale_line_id
+msgid "Source Sales Line"
+msgstr "源头销售线"
+
+#. module: sm_mrp_from_sale
+#: model:ir.model.fields,field_description:sm_mrp_from_sale.field_mrp_production__sm_source_sale_id
+msgid "Source Sales Order"
+msgstr "来源销售订单"
+
+#. module: sm_mrp_from_sale
+#. odoo-python
+#: code:addons/sm_mrp_from_sale/models/workflow.py:0
+msgid ""
+"You need Sales and Manufacturing access to create manufacturing orders."
+msgstr "您需要销售和制造访问权限才能创建制造订单。"
